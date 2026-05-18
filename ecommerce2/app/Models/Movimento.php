@@ -8,10 +8,10 @@ class Movimento extends Model
 {
     //colocamos o que é necessário no BD
     protected $fillable = [
-        'nome', 'marca', 'estoque'
+        'produto_id', 'quantidade', 'tipo'
     ];
 
-    public function movimentos(){
+    public function produto(){
         return $this->hasMany(Movimento::class);
     } //relacionamento um para muitos
 }
